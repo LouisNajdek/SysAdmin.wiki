@@ -90,7 +90,7 @@ Change computer name to: ad01-louis
 
 _Reboot_
 
-Try whoami and ping google.com in cmd to make sure things are working
+Try whoami and ping google.com in cmd to make sure things are working, as well as hostname
 
 **Installing the ADDS Role**
 
