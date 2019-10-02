@@ -78,6 +78,12 @@ Default startup EXCEPT FOR Product key (Click do this later) and set an administ
 
 Server Manager should start instantly. Change IPv4 to the following
 
+`IP Address:  10.0.5.5`
+`Netmask: 255.255.255.0`
+`Gateway 10.0.5.2 (Make sure fw01 is running).`
+`DNS 10.0.5.2`
+`Discoverable option.  If this dialog shows up, select`
+
 ![](https://lh6.googleusercontent.com/clfuLqaV_kZ9Awrr2fe8Sh5iYZaEud6aYXOhOA4AE_S7kgDgvgjnuSzz35DPwpkdy2i1_KmIt_Q_yFaFs13r8io-nr0044hh9QLN19H-puML4NbsS-kkPex15OJggXjvWA0jP0E)
 
 Change computer name to: ad01-louis
