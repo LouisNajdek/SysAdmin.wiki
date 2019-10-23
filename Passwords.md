@@ -3,6 +3,7 @@ fs01- Password: Ch@mplain22!!
 bob- b0bthatsmyboy!
 alice- j0nes!!
 
+web01- louis : b1gr3d123
 wks2- Ch@mplain22!!
 
 On vSphere the default root password for web01 is Ch@mpl@1n!19
