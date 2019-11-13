@@ -64,7 +64,7 @@ Setting up wordpress: https://www.digitalocean.com/community/tutorials/how-to-in
 
 `yum install rsync`
 
-`wget httpd://wordpress.org/latest.tar.gz`
+`wget http://wordpress.org/latest.tar.gz`
 
 `tar xzvf latest.tar.gz`
 
