@@ -12,4 +12,4 @@ I restarted ssh through systemctl restart sshd.
 
 I then tried to ssh in as root, and was unable to.
 
-Vi commands: control C to insert, :wq to write and quit
+Vi commands: shift C to insert, :wq to write and quit
