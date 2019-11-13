@@ -38,7 +38,7 @@ Run httpd
 
 `systemctl start httpd && systemctl enable httpd && systemctl status httpd`
 
-
+https://github.com/LouisNajdek/SysAdmin/wiki/LAMP-for-blog-assessment LAMP
 
 
 
