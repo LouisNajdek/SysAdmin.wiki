@@ -1,4 +1,4 @@
-CentOS configuration
+CentOS configuration (IF YOU NEED TO UNINSTALL PHP TYPE `yum uninstall php*`)
 
 `useradd louis`
 
@@ -11,6 +11,7 @@ Configure nmtui
 `nmtui`
 
 `systemctl restart network`
+
 
 Secure SSH: https://github.com/LouisNajdek/SysAdmin/wiki/Secure-SSH
 
@@ -64,7 +65,7 @@ Setting up wordpress: https://www.digitalocean.com/community/tutorials/how-to-in
 
 `yum install rsync`
 
-`wget http://wordpress.org/latest.tar.gz`
+`wget httpd://wordpress.org/latest.tar.gz`
 
 `tar xzvf latest.tar.gz`
 
