@@ -74,7 +74,7 @@ Screens where default needs to be changed:
 
 Change network adapter in Vsphere 
 
-Default startup EXCEPT FOR Product key (Click do this later) and set an administrator password(Ch@mplainSYS22)
+Default startup EXCEPT FOR Product key (Click do this later) and set an administrator password(Ch@mplainSYS22!)
 
 Server Manager should start instantly. Change IPv4 to the following
 
