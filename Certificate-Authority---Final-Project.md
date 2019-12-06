@@ -14,3 +14,4 @@ I set the validity period to 1 month.
 
 Certificate database location is C:\Windows\system32\CertLog
 
+https://docs.microsoft.com/en-us/windows-server/networking/core-network-guide/cncg/server-certs/create-an-alias-cname-record-in-dns-for-web1
