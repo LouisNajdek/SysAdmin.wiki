@@ -7,3 +7,5 @@ https://docs.google.com/document/d/1JdoUgWs7obDHrJfRAtmzxTBbNifgAnoJHji9P9-tCOo/
 pfsense admin password - b1gr3d123!
 
 ad01 admin password- b1gr3d123!
+
+mgmt01 admin password -b1gr3d123!
