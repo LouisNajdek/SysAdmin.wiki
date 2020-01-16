@@ -9,3 +9,7 @@ pfsense admin password - b1gr3d123!
 ad01 admin password- b1gr3d123!
 
 mgmt01 admin password -b1gr3d123!
+
+louis.najdek - l4mep-word
+
+louis.najdek-adm - c00lp-word
