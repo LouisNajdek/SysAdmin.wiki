@@ -5,3 +5,5 @@ https://docs.google.com/document/d/1F5sJLewhPx8MtU7NSOhxK0Wu8tKrBlgIk0YnA2V6Sos/
 https://docs.google.com/document/d/1JdoUgWs7obDHrJfRAtmzxTBbNifgAnoJHji9P9-tCOo/edit - LAB 1
 
 pfsense admin password - b1gr3d123!
+
+ad01 admin password- b1gr3d123!
