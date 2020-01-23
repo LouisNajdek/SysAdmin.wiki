@@ -10,6 +10,7 @@ ad01 admin password- b1gr3d123!
 
 mgmt01 admin password -b1gr3d123!
 
+web01 root password- b1gr3d123!
 louis.najdek - l4mep-word
 
 louis.najdek-adm - c00lp-word
