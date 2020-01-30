@@ -14,3 +14,5 @@ web01 root password- b1gr3d123!
 louis.najdek - l4mep-word
 
 louis.najdek-adm - c00lp-word
+
+nmon01- louis:b1gr3d123!
