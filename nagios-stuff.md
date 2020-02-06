@@ -5,4 +5,6 @@ https://linuxhostsupport.com/blog/how-to-install-nagios-core-on-centos-7/
 
 https://www.tecmint.com/how-to-add-linux-host-to-nagios-monitoring-server/
 
+https://www.tecmint.com/how-to-add-linux-host-to-nagios-monitoring-server/
+
 nagios admin password: password
