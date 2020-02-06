@@ -7,4 +7,4 @@ https://www.tecmint.com/how-to-add-linux-host-to-nagios-monitoring-server/
 
 https://www.tecmint.com/how-to-add-linux-host-to-nagios-monitoring-server/
 
-nagios admin password: password
+user: nagiosadmin - password: password
