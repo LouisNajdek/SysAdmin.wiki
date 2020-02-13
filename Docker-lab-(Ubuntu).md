@@ -1,0 +1,1 @@
+Adding a user to the sudo group - `sudo usermod -aG sudo _username_`
