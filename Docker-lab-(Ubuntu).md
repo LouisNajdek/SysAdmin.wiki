@@ -1,1 +1,32 @@
 Adding a user to the sudo group - `sudo usermod -aG sudo _username_`
+
+## Netplan
+
+The /etc/netplan YAML file has to be configured to the following specifications
+
+`network:`
+
+   `ethernets:`
+
+     `_adapter_:` 
+         
+     `addresses:`
+
+     `- ip address/prefix`
+
+    ` dhcp: false`
+
+     `gateway4: _ip address_`
+
+    ` nameservers:`
+
+        `addresses:`
+
+       ` - _ip address_`
+## Changing hostname
+
+Hostname change is a multi-step process. First, you need to change it on the command line using `hostnamectl set-hostname _hostname_ `
+
+Next, open the /etc/hosts file and change the hostname there. then open the cloud.cfg file and set ` preserve_hostname: ` to ` false `.
+       
+
