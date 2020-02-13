@@ -16,6 +16,8 @@ The /etc/netplan YAML file has to be configured to the following specifications
 
     ` dhcp: false`
 
+
+
      `gateway4: _ip address_`
 
     ` nameservers:`
@@ -28,5 +30,7 @@ The /etc/netplan YAML file has to be configured to the following specifications
 Hostname change is a multi-step process. First, you need to change it on the command line using `hostnamectl set-hostname _hostname_ `
 
 Next, open the /etc/hosts file and change the hostname there. then open the cloud.cfg file and set ` preserve_hostname: ` to ` false `.
+
+##Docker installation : https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
        
 
