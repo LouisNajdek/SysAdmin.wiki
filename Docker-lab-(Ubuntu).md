@@ -36,3 +36,8 @@ Next, open the /etc/hosts file and change the hostname there. then open the clou
    
 ### Allow port: sudo ufw allow _port_
 
+##Commands
+
+-d: Detached mode, docker will run in the background
+
+-P: Publish all
