@@ -34,7 +34,9 @@ Next, open the /etc/hosts file and change the hostname there. then open the clou
 
 ##Docker installation : https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
    
-### Allow port: sudo ufw allow _port_
+### Allow port: 
+
+sudo ufw allow _port_
 
 ## Commands
 
