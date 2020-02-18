@@ -19,13 +19,15 @@ version: '3.1'
 
 services:
 
-  mysql:
+  mariadb:
 
     image: mariadb:latest
 
     restart: unless-stopped
 
     environment:
+
+    #Environment variables, sets these as the configuration for mariadb.
 
       MYSQL_ROOT_PASSWORD: l4me_p4ssword
 
@@ -58,7 +60,7 @@ services:
 
       YOURLS_PASS: l4me_p4ssword
 
-      YOURLS_DB_HOST: mysql
+      YOURLS_DB_HOST: mariadb
 
       YOURLS_DB_USER: root
 
@@ -68,7 +70,7 @@ services:
 
     depends_on: 
 
-      - mysql
+      - mariadb
 
     networks:
 
@@ -85,6 +87,9 @@ networks:
 ***
 
 Run the yaml file with ` docker-compose up -d `, and wait a minute or so. 
+
+The yaml file installs mariadb and yourl, as well as setting the configuration for those things. This includes the URL for yourl as well as credentials for both mariadb and yourl.
+
 
 ## Web client configuration
 
