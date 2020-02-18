@@ -5,13 +5,13 @@ Adding a user to the sudo group - `sudo usermod -aG sudo _username_`
 
 The /etc/netplan YAML file has to be configured to the following specifications
 
-`network:`
+` network: `
 
    `ethernets:`
 
-     `_adapter_:` 
+     ` _adapter_: ` 
          
-     `addresses:`
+     ` addresses: `
 
      `- ip address/prefix`
 
