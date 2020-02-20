@@ -43,3 +43,7 @@ Next, open the /etc/hosts file and change the hostname there. then open the clou
 ` -d: Detached mode, docker will run in the background `
 
 ` -P: Publish all `
+
+`docker stop $(docker ps -a -q) ` 
+
+`docker system prune -a`
