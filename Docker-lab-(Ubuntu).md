@@ -47,3 +47,5 @@ Next, open the /etc/hosts file and change the hostname there. then open the clou
 `docker stop $(docker ps -a -q) ` 
 
 `docker system prune -a`
+
+`docker volume prune`
