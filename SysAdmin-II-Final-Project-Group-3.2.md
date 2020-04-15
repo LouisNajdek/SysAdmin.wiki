@@ -62,3 +62,22 @@ IPv4 Address: 172.16.1.22
 # util
 
 IPv4 Address: 172.16.1.15
+
+# DC2
+### Setup as backup domain controller
+
+password: Ch@mpl@1n!20 \
+ipv4 address: 172.16.1.13 \
+
+Install ADDS with Powershell: \
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` \
+Now, set the dns server as dc1, 172.16.1.12 \
+
+Within powershell: \
+`Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)`
+sign in as a domain admin account
+
+# WS2
+setup ws2 networking with dhcp
+set hostname and join the domain
+
