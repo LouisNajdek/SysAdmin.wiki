@@ -67,11 +67,11 @@ IPv4 Address: 172.16.1.15
 ### Setup as backup domain controller
 
 password: Ch@mpl@1n!20 \
-ipv4 address: 172.16.1.13 \
+ipv4 address: 172.16.1.21 \
 
 Install ADDS with Powershell: \
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` \
-Now, set the dns server as dc1, 172.16.1.12 \
+Now, set the dns server as dc1, 172.16.1.12 
 
 Within powershell: \
 `Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)`
