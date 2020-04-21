@@ -90,3 +90,15 @@ configure `/etc/dhcp/dhcpd.conf` so that it gives ips in a certain range for the
 
 # mgmt2
 setup network and change hostname
+
+# util
+
+`yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python -y`
+
+`realm join --user=administrator final.local`
+
+updated /etc/sssd/sssd.conf so fqdn not required for user accounts 
+
+`use_fully_qualified_names = False`
+
+`fallback_homedir = /home/%u`
