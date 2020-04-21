@@ -43,13 +43,9 @@ louis.najdek and louis.najdek-adm, both have Ch@mpl@1n!20 password
 
 
 # DHCP1
-
-IPv4 Address: 172.16.1.10
-
-
-Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then use `hostnamectl set-hostname dhcp1` to change hostname.
-
-`sudo yum install dhcp`
+IPv4 Address: 172.16.1.10 \
+Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then use `hostnamectl set-hostname dhcp1` to change hostname. \
+`sudo yum install dhcp` \
 
 # Workstation 1
 
@@ -88,8 +84,37 @@ configure `/etc/dhcp/dhcpd.conf` so that it gives ips in a certain range for the
 `systemctl enable dhcpd` \
 `systemctl start dhcpd`
 
+# Setting up ansible on dhcp1 and dhcp2
+`useradd final` \
+`passwd final` \
+`usermod -aG wheel final` \
+`vi /etc/sudoers.d/final` \
+in the file input: `final ALL=(ALL) NOPASSWD: ALL` \
+
+
 # mgmt2
-setup network and change hostname
+`cd /etc/netplan` \
+`vi 50-cloud-init.yaml` \
+the file should look like this and then the networking is done \
+`netplan apply` \
+`hostnamectl set-hostname mgmt2` \
+`sudo adduser final` \
+`usermod -aG sudo final` \
+`vi /etc/sudoers.d/final` \
+in the file input: `final ALL=(ALL) NOPASSWD: ALL` \
+final user can now elevate to root without password 
+
+### Install and setup ansible mgmt2
+`sudo apt-add-repository ppa:ansible/ansible` \
+`sudo apt-get update` \
+`sudo apt-get install sshpass ansible -y` \
+`sudo apt-get install python-pip python-setuptools -y` \
+`sudo pip install wheel pywinrm pywinrm[kerberos]` 
+
+**Logged in as user final on mgmt2** run: `ssh-keygen -t rsa -C "deployer"` \
+`ssh-copy-id -i ~/.ssh/id_rsa final@dhcp1` \
+`ssh-copy-id -i ~/.ssh/id_rsa final@dhcp2`
+
 
 # util
 
