@@ -129,3 +129,34 @@ updated /etc/sssd/sssd.conf so fqdn not required for user accounts
 `use_fully_qualified_names = False`
 
 `fallback_homedir = /home/%u`
+
+# Docker
+Setup networking and change host name \
+add an A record on dns manager for docker \
+`sudo apt update` \
+`sudo apt install apt-transport-https ca-certificates curl software-properties-common` \
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -` \
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"` \
+`sudo apt update` \
+`apt-cache policy docker-ce` \
+`sudo apt install docker-ce` \
+`sudo systemctl status docker` \
+`sudo apt install docker-compose`
+
+`docker-compose -f stack.yml up` \
+`sudo apt-get install rng-tools` \
+`sudo systemctl enable rng-tools` \
+`sudo systemctl start rng-tools`
+
+`git clone https://github.com/passbolt/passbolt_docker` \
+`cd passbolt_docker`
+
+If you want to edit some of the settings for the install such as database names and passwords:
+`cd /passbolt_docker/env` \
+Edit `mysql.env` and `passbolt.env` to look something like these: \
+[mysql.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/mysql.env) \
+[passbolt.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/passbolt.env)
+
+
+Once you've done that `docker-compose -f docker-compose.yml up`
+wait for the install to finish then on wks go to http://docker and it should bring you to passbolt.
