@@ -83,7 +83,7 @@ set hostname and join the domain
 # dhcp2
 configure network and change hostname.
 `sudo yum install dhcpd` \
-configure `/etc/dhcp/dhcpd.conf` so that it gives ips in a certain range for the network \
+configure `/etc/dhcp/dhcpd.conf` so that it looks like [this](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/dhcpd.conf) \
 `systemctl enable dhcpd` \
 `systemctl start dhcpd`
 
