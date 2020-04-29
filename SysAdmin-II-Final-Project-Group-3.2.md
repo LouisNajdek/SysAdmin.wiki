@@ -170,4 +170,20 @@ set the style to whatever you want \
 make sure the GPO is enforced to everyone and it is set to enforced. \
 now gpupdate and the background should be on all domain computers, you may need to logout and login or restart the system.
 
-### 
+### Enable remote desktop between ws1 and ws2
+open group policy \
+create a new GPO and name it \
+navigate to: Computer Configuration -> Policies -> Windows Settings -> Security Settings -> Windows Firewall with Advanced Security -> Windows Firewall with Advanced Security -> Inbound Rules and Create a New Rule \
+for rule type select port \
+set protocol to tcp on port 3389 \
+click next \
+choose allow connection \
+uncheck public \
+then name the rule \
+now we need to enable remote desktop \
+Go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Connections \
+Set "Allow users to connect remotely by using Remote Desktop Services" to Enable.
+Now go to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remote Desktop Services -> Remote Desktop Session Host -> Security \
+Set Require user authentication for remote connections by using Network Level Authentication to Enable. \
+Now remote desktop should be enabled. \
+Make sure to enforce the GPO before testing.
