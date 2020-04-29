@@ -72,8 +72,9 @@ Install ADDS with Powershell: \
 Now, set the dns server as dc1, 172.16.1.12 
 
 Within powershell: \
-`Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)`
-sign in as a domain admin account
+`Install-ADDSDomainController -DomainName "final.local" -Credential $(Get-Credential)` \
+sign in as a domain admin account \
+dc2 is now acting as a backup domain controller. on systems in the lan set primary dns to dc1 and secondary to dc2. 
 
 # WS2
 setup ws2 networking with dhcp
@@ -157,6 +158,5 @@ Edit `mysql.env` and `passbolt.env` to look something like these: \
 [mysql.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/mysql.env) \
 [passbolt.env](https://github.com/brian-anderson01/SYS-265-Tech-Journal/blob/master/docker01/passbolt.env)
 
-
-Once you've done that `docker-compose -f docker-compose.yml up`
+`docker-compose -f docker-compose.yml up` \
 wait for the install to finish then on wks go to http://docker and it should bring you to passbolt.
