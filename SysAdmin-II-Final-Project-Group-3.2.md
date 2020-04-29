@@ -30,6 +30,8 @@ Administrator Password: Ch@mpl@1n!20
 IPv4 Address: 172.16.1.14
 
 Install Remote Server Administration Tools
+ ## Ansible setup for windows
+`wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1 ` then update the ansible controller's inventory.txt to add a [windows] and [windows:vars] section.
 
 Add dc1 to server list
 
