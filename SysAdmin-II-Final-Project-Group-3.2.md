@@ -160,3 +160,14 @@ Edit `mysql.env` and `passbolt.env` to look something like these: \
 
 `docker-compose -f docker-compose.yml up` \
 wait for the install to finish then on wks go to http://docker and it should bring you to passbolt.
+
+# Group Policy
+### Deploy a domain wide background
+create a new GPO and name it \
+In Group Policy Management Editor go to User Configuration -> Policies -> Administrative Templates -> Desktop, and then click Desktop. In the details pane, double-click Desktop Wallpaper \
+click enabled on the left then choose a wallpaper from a path \
+set the style to whatever you want \
+make sure the GPO is enforced to everyone and it is set to enforced. \
+now gpupdate and the background should be on all domain computers, you may need to logout and login or restart the system.
+
+### 
