@@ -47,7 +47,7 @@ louis.najdek and louis.najdek-adm, both have Ch@mpl@1n!20 password
 # DHCP1
 IPv4 Address: 172.16.1.10 \
 Edit /etc/sysconfig/network-scripts/ifcfg-ens192 to change configurations, then use `hostnamectl set-hostname dhcp1` to change hostname. \
-`sudo yum install dhcp` \
+`sudo yum install dhcp`
 
 # Workstation 1
 
