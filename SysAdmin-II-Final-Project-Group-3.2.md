@@ -216,8 +216,29 @@ right click and choose properties \
 go to the profile tab \
 check the home folder box and user profile box \
 choose the drive letter that the share is on and for the location input: \\dfs1.final.local\sharename\%username%
-do the same for the profile path \
+do the same for the profile path
 
+Now we need to move the document folder \
+open group policy and create a new GPO and name it \
+edit \
+go to User Configuration-> Policies-> Windows Settings->Folder Redirection \
+choose the document folder and right click and choose properties \
+for settings choose basic \
+for the root path choose the shared drive \
+click ok \
+now repeat for the desktop, pictures, music, videos, favorites, contacts, downloads folders \
+now enforce the GPO and gpupdate. \
+after one or two logins the folders should show up in the shared drive. \
 
-
+### Creating Linux-Admins group on AD that can sudo to root
+Create a new group in active directory named linux-admins \
+add users to the group \
+on util: \
+`yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python` \
+`vi /etc/sssd/sssd.conf` \
+`vi /etc/sudoers.d/linux-admins` \
+input the following line: \
+`%linux-admins    ALL=(ALL)       ALL` \
+save the file \
+now any users that are part of the linux-admins group that login to util can elevate to root and run sudo commands.
 
