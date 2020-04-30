@@ -162,6 +162,7 @@ Edit `mysql.env` and `passbolt.env` to look something like these: \
 wait for the install to finish then on wks go to http://docker and it should bring you to passbolt.
 
 # Group Policy
+
 ### Deploy a domain wide background
 create a new GPO and name it \
 In Group Policy Management Editor go to User Configuration -> Policies -> Administrative Templates -> Desktop, and then click Desktop. In the details pane, double-click Desktop Wallpaper \
@@ -187,3 +188,36 @@ Now go to Computer Configuration -> Policies -> Administrative Templates -> Wind
 Set Require user authentication for remote connections by using Network Level Authentication to Enable. \
 Now remote desktop should be enabled. \
 Make sure to enforce the GPO before testing.
+
+### move W1 and W2 user profiles and home directories to a DFS share.
+create a shared folder on dfs1 \
+`cd C:\` \
+`mkdir share` \
+`NET SHARE sharename=c:\share  "/GRANT:Everyone,FULL"` \
+Now mount the share to a network drive on mgmt1: \
+Open group policy \
+go into final.local \
+create a new GPO and name it "shared drive from dfs1" \
+right click and edit the gpo \
+go to User Configuration -> Preferences -> Windows Settings -> Drive Maps
+Right-click on Drive Maps and then click New -> Mapped Drive \
+click the action drop down and choose create \
+set the location as \\\dfs1.final.local\sharename \
+label it as dfs1 share \
+choose a drive letter or just let it choose itself \
+check the reconnect box \
+at the bottom choose "show this device" on the left and on the right choose "show all drives" \
+now go to the common tab and check "run in logged-on user's..." \
+now run gpupdate or reboot and the drive should show up 
+
+on mgmt go to ad users and computers \
+select the users who's home directories are being sent to dfs (ctrl click) \
+right click and choose properties \
+go to the profile tab \
+check the home folder box and user profile box \
+choose the drive letter that the share is on and for the location input: \\dfs1.final.local\sharename\%username%
+do the same for the profile path \
+
+
+
+
